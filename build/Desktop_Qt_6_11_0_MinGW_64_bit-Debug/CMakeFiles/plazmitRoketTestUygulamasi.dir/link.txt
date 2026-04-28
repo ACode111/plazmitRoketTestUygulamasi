@@ -1,0 +1,3 @@
+C:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\plazmitRoketTestUygulamasi.dir/objects.a
+C:\Qt\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\plazmitRoketTestUygulamasi.dir/objects.a @CMakeFiles\plazmitRoketTestUygulamasi.dir\objects1.rsp
+C:\Qt\Tools\mingw1310_64\bin\g++.exe -g -mwindows -Wl,--whole-archive CMakeFiles\plazmitRoketTestUygulamasi.dir/objects.a -Wl,--no-whole-archive -o plazmitRoketTestUygulamasi.exe -Wl,--out-implib,libplazmitRoketTestUygulamasi.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\plazmitRoketTestUygulamasi.dir\linkLibs.rsp
